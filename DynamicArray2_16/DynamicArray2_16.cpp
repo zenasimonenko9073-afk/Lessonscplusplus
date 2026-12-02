@@ -31,21 +31,6 @@ void FillRow(int* arr, int cols)
         arr[i] = rand() % 10;
     }
 }
-int** AddRowStart(int** arr, int& rows, int cols)
-{
-    int** temp = new int* [rows + 1];
-    temp[0] = new int[cols];
-    FillRow(temp[0], cols);
-    for (int i = 0; i < rows; i++)
-    {
-        temp[i + 1] = arr[i];
-    }
-    
-   
-    delete[]arr;
-    rows++;
-    return temp;
-}
 int** DelRowByPosition(int** arr, int& rows, int cols, int pos)
 {
     int** temp = new int* [rows - 1];
@@ -89,6 +74,37 @@ int** DelRowByPosition(int** arr, int& rows, int cols, int pos)
 //    cols++;
 //    return temp;
 //}
+int** AddColStart(int** arr, int rows, int& cols)
+{
+    int** temp = new int* [rows];
+    for (int i = 0; i < rows; i++)
+    {
+        temp[i] = new int[cols + 1];
+    }
+    for (int i = 0; i < rows; i++)
+    {
+        temp[i][0] = 5;
+    }
+
+    
+    for (int i = 0; i < rows; i++)
+    {
+        for (int j = 0; j < cols; j++)
+        {
+            temp[i][j + 1] = arr[i][j];
+        }
+    }
+
+    
+    for (int i = 0; i < rows; i++)
+    {
+        delete[] arr[i];
+    }
+    delete[] arr;
+
+    cols++;
+    return temp;
+}
 void DeleteRowStart(int**& arr, int& rows, int cols)
 {
     int** temp = new int* [rows - 1];
@@ -115,7 +131,7 @@ int main()
     }
     InitArray(arr, rows, cols);
     ShowArray(arr, rows, cols);
-    arr = AddRowStart(arr, rows, cols);
+    arr = AddColStart(arr, rows, cols);
     ShowArray(arr, rows, cols);
 
     //arr = AddRowStart(arr, rows, cols);
