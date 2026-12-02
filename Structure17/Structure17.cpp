@@ -25,7 +25,7 @@ Prmachine Init(Prmachine &machine)
 	return machine;
 }
 
-void Show2(Prmachine &machine)
+void Show2(Prmachine machine)
 {
 	cout << "Firm : " << machine.firm << endl;
 	cout << "Color : " << machine.color << endl;

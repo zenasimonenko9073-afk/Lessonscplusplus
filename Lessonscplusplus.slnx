@@ -8,6 +8,7 @@
   <Project Path="04Lesonscplusplus/04Lesonscplusplus.vcxproj" Id="be07b6f9-df41-4d1b-a34b-e897194feb71" />
   <Project Path="Array5DZ/Array5DZ.vcxproj" Id="552f6f3a-cdea-4e23-a9b4-ffef8659f9a9" />
   <Project Path="Array_6/Array_6.vcxproj" Id="da51cf7a-d030-4374-b051-f45d88620a83" />
+  <Project Path="CRows15/CRows15.vcxproj" Id="0cd1eb73-36dd-41e8-b4b2-e7ca806f7b18" />
   <Project Path="DynamicArray12/DynamicArray12.vcxproj" Id="53498f5d-4b06-4983-bea9-4c45a3156445" />
   <Project Path="DynamicArray2_16/DynamicArray2_16.vcxproj" Id="05cba078-b550-4288-b777-eec097e9d11c" />
   <Project Path="Functions07/Functions07.vcxproj" Id="c8929b01-2267-4bbb-a88a-0771481e24ec" />
@@ -15,6 +16,9 @@
   <Project Path="RecurFunc10.1/RecurFunc10.1.vcxproj" Id="5b4a9ed7-b789-47f9-afed-8bf1bf177c3c" />
   <Project Path="RetrayFunc8/RetrayFunc8.vcxproj" Id="59205961-f5cb-4241-9855-e20f973206ac" />
   <Project Path="SearchSort10.2/SearchSort10.2.vcxproj" Id="01b1c0d6-d558-4f3a-89d0-45f85d1f3d41" />
+  <Project Path="StructFile20/StructFile20.vcxproj" Id="fb38b326-d120-425f-917d-6f14ff8df8ad" />
   <Project Path="Structure17/Structure17.vcxproj" Id="b1d8f52c-69e7-441c-b050-14beb6d04edd" />
   <Project Path="TemplateFunc9/TemplateFunc9.vcxproj" Id="ef8378db-141f-4268-ba1f-3a8810426f54" />
+  <Project Path="VodeoShop_struct18/VodeoShop_struct18.vcxproj" Id="1c72c08d-9bc5-4ccc-86d6-4bdc8276c39f" />
+  <Project Path="WorkWithFile19/WorkWithFile19.vcxproj" Id="ee0070a3-ea6d-47f1-9808-28ecd616f516" />
 </Solution>
